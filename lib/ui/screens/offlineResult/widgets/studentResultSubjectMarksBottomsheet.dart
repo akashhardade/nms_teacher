@@ -1,7 +1,7 @@
-import 'package:eschool_saas_staff/data/models/offlineExamSubjectResult.dart';
-import 'package:eschool_saas_staff/ui/widgets/customBottomsheet.dart';
-import 'package:eschool_saas_staff/ui/widgets/customTextContainer.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
+import 'package:nms_teacher/data/models/offlineExamSubjectResult.dart';
+import 'package:nms_teacher/ui/widgets/customBottomsheet.dart';
+import 'package:nms_teacher/ui/widgets/customTextContainer.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
 import 'package:flutter/material.dart';
 
 class StudentResultSubjectMarksBottomsheet extends StatelessWidget {

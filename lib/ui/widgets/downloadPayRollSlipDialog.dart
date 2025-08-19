@@ -1,9 +1,9 @@
-import 'package:eschool_saas_staff/cubits/payRoll/downloadPayRollSlipCubit.dart';
-import 'package:eschool_saas_staff/data/models/payRoll.dart';
-import 'package:eschool_saas_staff/ui/widgets/customCircularProgressIndicator.dart';
-import 'package:eschool_saas_staff/ui/widgets/customTextContainer.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
-import 'package:eschool_saas_staff/utils/utils.dart';
+import 'package:nms_teacher/cubits/payRoll/downloadPayRollSlipCubit.dart';
+import 'package:nms_teacher/data/models/payRoll.dart';
+import 'package:nms_teacher/ui/widgets/customCircularProgressIndicator.dart';
+import 'package:nms_teacher/ui/widgets/customTextContainer.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
+import 'package:nms_teacher/utils/utils.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:get/route_manager.dart';

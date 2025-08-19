@@ -1,6 +1,6 @@
-import 'package:eschool_saas_staff/data/models/holiday.dart';
-import 'package:eschool_saas_staff/data/models/studentAttendance.dart';
-import 'package:eschool_saas_staff/data/repositories/attendanceRepository.dart';
+import 'package:nms_teacher/data/models/holiday.dart';
+import 'package:nms_teacher/data/models/studentAttendance.dart';
+import 'package:nms_teacher/data/repositories/attendanceRepository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class AttendanceState {}

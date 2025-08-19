@@ -1,11 +1,11 @@
-import 'package:eschool_saas_staff/data/models/holiday.dart';
-import 'package:eschool_saas_staff/data/models/leaveDetails.dart';
-import 'package:eschool_saas_staff/data/models/userDetails.dart';
-import 'package:eschool_saas_staff/data/repositories/leaveRepository.dart';
-import 'package:eschool_saas_staff/data/repositories/settingsRepository.dart';
-import 'package:eschool_saas_staff/data/repositories/statisticsRepository.dart';
-import 'package:eschool_saas_staff/data/repositories/teacherRepository.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
+import 'package:nms_teacher/data/models/holiday.dart';
+import 'package:nms_teacher/data/models/leaveDetails.dart';
+import 'package:nms_teacher/data/models/userDetails.dart';
+import 'package:nms_teacher/data/repositories/leaveRepository.dart';
+import 'package:nms_teacher/data/repositories/settingsRepository.dart';
+import 'package:nms_teacher/data/repositories/statisticsRepository.dart';
+import 'package:nms_teacher/data/repositories/teacherRepository.dart';
+import 'package:nms_teacher/utils/constants.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class HomeScreenDataState {}

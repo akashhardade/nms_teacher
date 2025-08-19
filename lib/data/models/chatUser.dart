@@ -1,6 +1,6 @@
-import 'package:eschool_saas_staff/data/models/chatUserRole.dart';
-import 'package:eschool_saas_staff/data/models/classSection.dart';
-import 'package:eschool_saas_staff/data/models/subjectTeacher.dart';
+import 'package:nms_teacher/data/models/chatUserRole.dart';
+import 'package:nms_teacher/data/models/classSection.dart';
+import 'package:nms_teacher/data/models/subjectTeacher.dart';
 
 class ChatUser {
   const ChatUser({

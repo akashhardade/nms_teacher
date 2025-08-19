@@ -1,8 +1,8 @@
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:eschool_saas_staff/data/models/notificationDetails.dart';
-import 'package:eschool_saas_staff/ui/widgets/customTextContainer.dart';
-import 'package:eschool_saas_staff/ui/widgets/readMoreTextContainer.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
+import 'package:nms_teacher/data/models/notificationDetails.dart';
+import 'package:nms_teacher/ui/widgets/customTextContainer.dart';
+import 'package:nms_teacher/ui/widgets/readMoreTextContainer.dart';
+import 'package:nms_teacher/utils/constants.dart';
 import 'package:flutter/material.dart';
 import 'package:timeago/timeago.dart' as timeago;
 

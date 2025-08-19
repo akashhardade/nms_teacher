@@ -1,5 +1,5 @@
-import 'package:eschool_saas_staff/data/models/offlineExamTimetableSlot.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
+import 'package:nms_teacher/data/models/offlineExamTimetableSlot.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
 
 class OfflineExam {
   final int? id;

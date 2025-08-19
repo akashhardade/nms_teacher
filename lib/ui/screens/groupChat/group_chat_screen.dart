@@ -1,10 +1,10 @@
 import 'dart:developer';
 import 'dart:io';
 
-import 'package:eschool_saas_staff/cubits/authentication/authCubit.dart';
-import 'package:eschool_saas_staff/cubits/chat/groupChat.dart';
-import 'package:eschool_saas_staff/ui/screens/home/widgets/chatContainer/widgets/selectAttachementBottomsheet.dart';
-import 'package:eschool_saas_staff/utils/utils.dart';
+import 'package:nms_teacher/cubits/authentication/authCubit.dart';
+import 'package:nms_teacher/cubits/chat/groupChat.dart';
+import 'package:nms_teacher/ui/screens/home/widgets/chatContainer/widgets/selectAttachementBottomsheet.dart';
+import 'package:nms_teacher/utils/utils.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:image_picker/image_picker.dart';

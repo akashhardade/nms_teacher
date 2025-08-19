@@ -1,5 +1,5 @@
-import 'package:eschool_saas_staff/data/models/models.dart';
-import 'package:eschool_saas_staff/data/repositories/chatRepository.dart';
+import 'package:nms_teacher/data/models/models.dart';
+import 'package:nms_teacher/data/repositories/chatRepository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 enum ChatUsersFetchStatus { initial, loading, success, failure }

@@ -1,12 +1,12 @@
-import 'package:eschool_saas_staff/data/models/userDetails.dart';
-import 'package:eschool_saas_staff/ui/styles/themeExtensions/customColorsExtension.dart';
-import 'package:eschool_saas_staff/ui/widgets/customAppbar.dart';
-import 'package:eschool_saas_staff/ui/widgets/customTextContainer.dart';
-import 'package:eschool_saas_staff/ui/widgets/profileImageContainer.dart';
-import 'package:eschool_saas_staff/ui/widgets/textWithFadedBackgroundContainer.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
-import 'package:eschool_saas_staff/utils/utils.dart';
+import 'package:nms_teacher/data/models/userDetails.dart';
+import 'package:nms_teacher/ui/styles/themeExtensions/customColorsExtension.dart';
+import 'package:nms_teacher/ui/widgets/customAppbar.dart';
+import 'package:nms_teacher/ui/widgets/customTextContainer.dart';
+import 'package:nms_teacher/ui/widgets/profileImageContainer.dart';
+import 'package:nms_teacher/ui/widgets/textWithFadedBackgroundContainer.dart';
+import 'package:nms_teacher/utils/constants.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
+import 'package:nms_teacher/utils/utils.dart';
 import 'package:flutter/material.dart';
 import 'package:get/route_manager.dart';
 

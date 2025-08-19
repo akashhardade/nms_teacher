@@ -1,15 +1,15 @@
 import 'dart:math';
 
-import 'package:eschool_saas_staff/data/models/leaveRequest.dart';
-import 'package:eschool_saas_staff/ui/screens/leaveRequestsScreen.dart';
-import 'package:eschool_saas_staff/ui/styles/themeExtensions/customColorsExtension.dart';
-import 'package:eschool_saas_staff/ui/widgets/customBottomsheet.dart';
-import 'package:eschool_saas_staff/ui/widgets/customTextButton.dart';
-import 'package:eschool_saas_staff/ui/widgets/customTextContainer.dart';
-import 'package:eschool_saas_staff/ui/widgets/textWithFadedBackgroundContainer.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
-import 'package:eschool_saas_staff/utils/utils.dart';
+import 'package:nms_teacher/data/models/leaveRequest.dart';
+import 'package:nms_teacher/ui/screens/leaveRequestsScreen.dart';
+import 'package:nms_teacher/ui/styles/themeExtensions/customColorsExtension.dart';
+import 'package:nms_teacher/ui/widgets/customBottomsheet.dart';
+import 'package:nms_teacher/ui/widgets/customTextButton.dart';
+import 'package:nms_teacher/ui/widgets/customTextContainer.dart';
+import 'package:nms_teacher/ui/widgets/textWithFadedBackgroundContainer.dart';
+import 'package:nms_teacher/utils/constants.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
+import 'package:nms_teacher/utils/utils.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 

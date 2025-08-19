@@ -1,13 +1,13 @@
-import 'package:eschool_saas_staff/app/routes.dart';
-import 'package:eschool_saas_staff/cubits/homeScreenDataCubit.dart';
-import 'package:eschool_saas_staff/data/models/userDetails.dart';
-import 'package:eschool_saas_staff/ui/screens/home/widgets/homeContainer/widgets/contentTitleWithViewmoreButton.dart';
-import 'package:eschool_saas_staff/ui/screens/teacherTimeTableDetailsScreen.dart';
-import 'package:eschool_saas_staff/ui/screens/teachersScreen.dart';
-import 'package:eschool_saas_staff/ui/widgets/customTextContainer.dart';
-import 'package:eschool_saas_staff/ui/widgets/profileImageContainer.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
+import 'package:nms_teacher/app/routes.dart';
+import 'package:nms_teacher/cubits/homeScreenDataCubit.dart';
+import 'package:nms_teacher/data/models/userDetails.dart';
+import 'package:nms_teacher/ui/screens/home/widgets/homeContainer/widgets/contentTitleWithViewmoreButton.dart';
+import 'package:nms_teacher/ui/screens/teacherTimeTableDetailsScreen.dart';
+import 'package:nms_teacher/ui/screens/teachersScreen.dart';
+import 'package:nms_teacher/ui/widgets/customTextContainer.dart';
+import 'package:nms_teacher/ui/widgets/profileImageContainer.dart';
+import 'package:nms_teacher/utils/constants.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';

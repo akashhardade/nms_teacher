@@ -1,5 +1,5 @@
-import 'package:eschool_saas_staff/data/models/lesson.dart';
-import 'package:eschool_saas_staff/utils/api.dart';
+import 'package:nms_teacher/data/models/lesson.dart';
+import 'package:nms_teacher/utils/api.dart';
 import 'package:flutter/foundation.dart';
 
 class LessonRepository {

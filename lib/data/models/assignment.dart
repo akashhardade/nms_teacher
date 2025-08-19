@@ -1,6 +1,6 @@
-import 'package:eschool_saas_staff/data/models/classSection.dart';
-import 'package:eschool_saas_staff/data/models/studyMaterial.dart';
-import 'package:eschool_saas_staff/data/models/subject.dart';
+import 'package:nms_teacher/data/models/classSection.dart';
+import 'package:nms_teacher/data/models/studyMaterial.dart';
+import 'package:nms_teacher/data/models/subject.dart';
 
 class Assignment {
   Assignment({

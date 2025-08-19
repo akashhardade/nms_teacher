@@ -1,14 +1,14 @@
-import 'package:eschool_saas_staff/cubits/authentication/authCubit.dart';
-import 'package:eschool_saas_staff/cubits/homeScreenDataCubit.dart';
-import 'package:eschool_saas_staff/cubits/userDetails/staffAllowedPermissionsAndModulesCubit.dart';
-import 'package:eschool_saas_staff/ui/screens/home/widgets/homeContainer/widgets/holidaysContainer.dart';
-import 'package:eschool_saas_staff/ui/screens/home/widgets/homeContainer/widgets/homeOverviewContainer.dart';
-import 'package:eschool_saas_staff/ui/screens/home/widgets/homeContainer/widgets/leavesContainer.dart';
-import 'package:eschool_saas_staff/ui/screens/home/widgets/homeContainer/widgets/teachersTimeTableContainer.dart';
-import 'package:eschool_saas_staff/ui/screens/home/widgets/homeContainer/widgets/homeContainerAppbar.dart';
-import 'package:eschool_saas_staff/ui/widgets/customCircularProgressIndicator.dart';
-import 'package:eschool_saas_staff/ui/widgets/errorContainer.dart';
-import 'package:eschool_saas_staff/utils/systemModulesAndPermissions.dart';
+import 'package:nms_teacher/cubits/authentication/authCubit.dart';
+import 'package:nms_teacher/cubits/homeScreenDataCubit.dart';
+import 'package:nms_teacher/cubits/userDetails/staffAllowedPermissionsAndModulesCubit.dart';
+import 'package:nms_teacher/ui/screens/home/widgets/homeContainer/widgets/holidaysContainer.dart';
+import 'package:nms_teacher/ui/screens/home/widgets/homeContainer/widgets/homeOverviewContainer.dart';
+import 'package:nms_teacher/ui/screens/home/widgets/homeContainer/widgets/leavesContainer.dart';
+import 'package:nms_teacher/ui/screens/home/widgets/homeContainer/widgets/teachersTimeTableContainer.dart';
+import 'package:nms_teacher/ui/screens/home/widgets/homeContainer/widgets/homeContainerAppbar.dart';
+import 'package:nms_teacher/ui/widgets/customCircularProgressIndicator.dart';
+import 'package:nms_teacher/ui/widgets/errorContainer.dart';
+import 'package:nms_teacher/utils/systemModulesAndPermissions.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

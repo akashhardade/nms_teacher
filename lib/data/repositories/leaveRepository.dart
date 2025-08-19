@@ -1,9 +1,9 @@
 import 'package:dio/dio.dart';
-import 'package:eschool_saas_staff/data/models/leaveDetails.dart';
-import 'package:eschool_saas_staff/data/models/leaveRequest.dart';
-import 'package:eschool_saas_staff/data/models/leaveSettings.dart';
-import 'package:eschool_saas_staff/utils/api.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
+import 'package:nms_teacher/data/models/leaveDetails.dart';
+import 'package:nms_teacher/data/models/leaveRequest.dart';
+import 'package:nms_teacher/data/models/leaveSettings.dart';
+import 'package:nms_teacher/utils/api.dart';
+import 'package:nms_teacher/utils/constants.dart';
 
 class LeaveRepository {
   Future<List<LeaveDetails>> getLeaves(

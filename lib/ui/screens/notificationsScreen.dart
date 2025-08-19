@@ -1,10 +1,10 @@
 
-import 'package:eschool_saas_staff/cubits/announcement/localNotificationsCubit.dart';
-import 'package:eschool_saas_staff/ui/widgets/customAppbar.dart';
-import 'package:eschool_saas_staff/ui/widgets/errorContainer.dart';
-import 'package:eschool_saas_staff/ui/widgets/notificationItemContainer.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
-import 'package:eschool_saas_staff/utils/utils.dart';
+import 'package:nms_teacher/cubits/announcement/localNotificationsCubit.dart';
+import 'package:nms_teacher/ui/widgets/customAppbar.dart';
+import 'package:nms_teacher/ui/widgets/errorContainer.dart';
+import 'package:nms_teacher/ui/widgets/notificationItemContainer.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
+import 'package:nms_teacher/utils/utils.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

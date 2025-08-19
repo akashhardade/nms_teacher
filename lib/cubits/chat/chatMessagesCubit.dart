@@ -1,6 +1,6 @@
-import 'package:eschool_saas_staff/data/models/chatMessage.dart';
-import 'package:eschool_saas_staff/data/models/chatMessagesResponse.dart';
-import 'package:eschool_saas_staff/data/repositories/chatRepository.dart';
+import 'package:nms_teacher/data/models/chatMessage.dart';
+import 'package:nms_teacher/data/models/chatMessagesResponse.dart';
+import 'package:nms_teacher/data/repositories/chatRepository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 sealed class ChatMessagesState {}

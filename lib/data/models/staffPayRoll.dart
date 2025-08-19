@@ -1,7 +1,7 @@
-import 'package:eschool_saas_staff/data/models/leaveRequest.dart';
-import 'package:eschool_saas_staff/data/models/payRoll.dart';
-import 'package:eschool_saas_staff/data/models/staffSalary.dart';
-import 'package:eschool_saas_staff/data/models/userDetails.dart';
+import 'package:nms_teacher/data/models/leaveRequest.dart';
+import 'package:nms_teacher/data/models/payRoll.dart';
+import 'package:nms_teacher/data/models/staffSalary.dart';
+import 'package:nms_teacher/data/models/userDetails.dart';
 
 class StaffPayRoll {
   final int? id;

@@ -1,8 +1,8 @@
-import 'package:eschool_saas_staff/data/models/studyMaterial.dart';
-import 'package:eschool_saas_staff/ui/screens/teacherAcademics/widgets/studyMaterialContainer.dart';
-import 'package:eschool_saas_staff/ui/widgets/customBottomsheet.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
+import 'package:nms_teacher/data/models/studyMaterial.dart';
+import 'package:nms_teacher/ui/screens/teacherAcademics/widgets/studyMaterialContainer.dart';
+import 'package:nms_teacher/ui/widgets/customBottomsheet.dart';
+import 'package:nms_teacher/utils/constants.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
 import 'package:flutter/material.dart';
 
 class AnnouncementFilesBottomsheet extends StatelessWidget {

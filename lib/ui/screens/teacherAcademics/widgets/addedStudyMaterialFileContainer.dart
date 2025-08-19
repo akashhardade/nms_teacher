@@ -1,10 +1,10 @@
-import 'package:eschool_saas_staff/data/models/pickedStudyMaterial.dart';
-import 'package:eschool_saas_staff/ui/screens/teacherAcademics/widgets/addStudyMaterialBottomsheet.dart';
-import 'package:eschool_saas_staff/ui/styles/themeExtensions/customColorsExtension.dart';
-import 'package:eschool_saas_staff/ui/widgets/customTextContainer.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
-import 'package:eschool_saas_staff/utils/utils.dart';
+import 'package:nms_teacher/data/models/pickedStudyMaterial.dart';
+import 'package:nms_teacher/ui/screens/teacherAcademics/widgets/addStudyMaterialBottomsheet.dart';
+import 'package:nms_teacher/ui/styles/themeExtensions/customColorsExtension.dart';
+import 'package:nms_teacher/ui/widgets/customTextContainer.dart';
+import 'package:nms_teacher/utils/constants.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
+import 'package:nms_teacher/utils/utils.dart';
 import 'package:flutter/material.dart';
 
 class AddedStudyMaterialContainer extends StatelessWidget {

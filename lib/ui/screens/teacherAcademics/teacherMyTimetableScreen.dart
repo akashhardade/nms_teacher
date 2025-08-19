@@ -1,12 +1,12 @@
-import 'package:eschool_saas_staff/cubits/teacherAcademics/teacherMyTimetableCubit.dart';
-import 'package:eschool_saas_staff/ui/widgets/customAppbar.dart';
-import 'package:eschool_saas_staff/ui/widgets/customCircularProgressIndicator.dart';
-import 'package:eschool_saas_staff/ui/widgets/errorContainer.dart';
-import 'package:eschool_saas_staff/ui/widgets/timetableSlotContainer.dart';
-import 'package:eschool_saas_staff/ui/widgets/weekdaysContainer.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
-import 'package:eschool_saas_staff/utils/utils.dart';
+import 'package:nms_teacher/cubits/teacherAcademics/teacherMyTimetableCubit.dart';
+import 'package:nms_teacher/ui/widgets/customAppbar.dart';
+import 'package:nms_teacher/ui/widgets/customCircularProgressIndicator.dart';
+import 'package:nms_teacher/ui/widgets/errorContainer.dart';
+import 'package:nms_teacher/ui/widgets/timetableSlotContainer.dart';
+import 'package:nms_teacher/ui/widgets/weekdaysContainer.dart';
+import 'package:nms_teacher/utils/constants.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
+import 'package:nms_teacher/utils/utils.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

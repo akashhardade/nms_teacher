@@ -1,4 +1,4 @@
-import 'package:eschool_saas_staff/data/models/chatContact.dart';
+import 'package:nms_teacher/data/models/chatContact.dart';
 
 class UserChatHistory {
   const UserChatHistory({

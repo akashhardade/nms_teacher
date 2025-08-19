@@ -1,15 +1,15 @@
-import 'package:eschool_saas_staff/data/models/classSection.dart';
-import 'package:eschool_saas_staff/data/models/sessionYear.dart';
-import 'package:eschool_saas_staff/data/models/studentDetails.dart';
-import 'package:eschool_saas_staff/ui/widgets/customAppbar.dart';
-import 'package:eschool_saas_staff/ui/widgets/customRoundedButton.dart';
-import 'package:eschool_saas_staff/ui/widgets/customTabContainer.dart';
-import 'package:eschool_saas_staff/ui/widgets/customTextContainer.dart';
-import 'package:eschool_saas_staff/ui/widgets/profileImageContainer.dart';
-import 'package:eschool_saas_staff/ui/widgets/tabBackgroundContainer.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
-import 'package:eschool_saas_staff/utils/utils.dart';
+import 'package:nms_teacher/data/models/classSection.dart';
+import 'package:nms_teacher/data/models/sessionYear.dart';
+import 'package:nms_teacher/data/models/studentDetails.dart';
+import 'package:nms_teacher/ui/widgets/customAppbar.dart';
+import 'package:nms_teacher/ui/widgets/customRoundedButton.dart';
+import 'package:nms_teacher/ui/widgets/customTabContainer.dart';
+import 'package:nms_teacher/ui/widgets/customTextContainer.dart';
+import 'package:nms_teacher/ui/widgets/profileImageContainer.dart';
+import 'package:nms_teacher/ui/widgets/tabBackgroundContainer.dart';
+import 'package:nms_teacher/utils/constants.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
+import 'package:nms_teacher/utils/utils.dart';
 import 'package:flutter/material.dart';
 import 'package:get/route_manager.dart';
 

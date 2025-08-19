@@ -1,5 +1,5 @@
-import 'package:eschool_saas_staff/data/models/subject.dart';
-import 'package:eschool_saas_staff/data/models/userDetails.dart';
+import 'package:nms_teacher/data/models/subject.dart';
+import 'package:nms_teacher/data/models/userDetails.dart';
 
 class SubjectTeacher {
   final int? id;

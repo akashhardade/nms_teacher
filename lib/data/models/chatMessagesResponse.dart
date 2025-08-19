@@ -1,4 +1,4 @@
-import 'package:eschool_saas_staff/data/models/chatMessage.dart';
+import 'package:nms_teacher/data/models/chatMessage.dart';
 
 class ChatMessagesResponse {
   const ChatMessagesResponse({

@@ -1,8 +1,8 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:eschool_saas_staff/data/models/chatMessage.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
+import 'package:nms_teacher/data/models/chatMessage.dart';
+import 'package:nms_teacher/utils/constants.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:web_socket_channel/io.dart';

@@ -1,4 +1,4 @@
-import 'package:eschool_saas_staff/data/models/subject.dart';
+import 'package:nms_teacher/data/models/subject.dart';
 
 class OfflineExamTimeTableSlot {
   final int? totalMarks;

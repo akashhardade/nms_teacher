@@ -1,6 +1,6 @@
-import 'package:eschool_saas_staff/data/models/offlineExamSubjectResult.dart';
-import 'package:eschool_saas_staff/data/models/paidFeeDetails.dart';
-import 'package:eschool_saas_staff/data/models/student.dart';
+import 'package:nms_teacher/data/models/offlineExamSubjectResult.dart';
+import 'package:nms_teacher/data/models/paidFeeDetails.dart';
+import 'package:nms_teacher/data/models/student.dart';
 
 class StudentDetails {
   final int? id;

@@ -1,4 +1,4 @@
-import 'package:eschool_saas_staff/utils/constants.dart';
+import 'package:nms_teacher/utils/constants.dart';
 import 'package:flutter/material.dart';
 
 class TabBackgroundContainer extends StatelessWidget {

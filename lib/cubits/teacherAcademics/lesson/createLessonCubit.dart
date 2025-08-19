@@ -1,5 +1,5 @@
-import 'package:eschool_saas_staff/data/models/pickedStudyMaterial.dart';
-import 'package:eschool_saas_staff/data/repositories/lessonRepository.dart';
+import 'package:nms_teacher/data/models/pickedStudyMaterial.dart';
+import 'package:nms_teacher/data/repositories/lessonRepository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class CreateLessonState {}

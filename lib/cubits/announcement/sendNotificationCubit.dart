@@ -1,6 +1,6 @@
-import 'package:eschool_saas_staff/data/repositories/announcementRepository.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
+import 'package:nms_teacher/data/repositories/announcementRepository.dart';
+import 'package:nms_teacher/utils/constants.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class SendNotificationState {}

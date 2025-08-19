@@ -1,8 +1,8 @@
-import 'package:eschool_saas_staff/data/models/exam.dart';
-import 'package:eschool_saas_staff/data/models/studentAttendance.dart';
-import 'package:eschool_saas_staff/data/models/studentDetails.dart';
-import 'package:eschool_saas_staff/utils/api.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
+import 'package:nms_teacher/data/models/exam.dart';
+import 'package:nms_teacher/data/models/studentAttendance.dart';
+import 'package:nms_teacher/data/models/studentDetails.dart';
+import 'package:nms_teacher/utils/api.dart';
+import 'package:nms_teacher/utils/constants.dart';
 import 'package:flutter/foundation.dart';
 
 class StudentRepository {

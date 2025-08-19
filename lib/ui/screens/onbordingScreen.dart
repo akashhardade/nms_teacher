@@ -1,7 +1,7 @@
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:eschool_saas_staff/cubits/schoolDetailsCubit.dart';
-import 'package:eschool_saas_staff/utils/hiveBoxKeys.dart';
-import 'package:eschool_saas_staff/utils/utils.dart';
+import 'package:nms_teacher/cubits/schoolDetailsCubit.dart';
+import 'package:nms_teacher/utils/hiveBoxKeys.dart';
+import 'package:nms_teacher/utils/utils.dart';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';

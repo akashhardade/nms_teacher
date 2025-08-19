@@ -1,6 +1,6 @@
-import 'package:eschool_saas_staff/data/models/holiday.dart';
-import 'package:eschool_saas_staff/data/models/studentAttendance.dart';
-import 'package:eschool_saas_staff/utils/api.dart';
+import 'package:nms_teacher/data/models/holiday.dart';
+import 'package:nms_teacher/data/models/studentAttendance.dart';
+import 'package:nms_teacher/utils/api.dart';
 
 class AttendanceRepository {
   Future<

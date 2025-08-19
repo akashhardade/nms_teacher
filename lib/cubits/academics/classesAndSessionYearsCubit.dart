@@ -1,6 +1,6 @@
-import 'package:eschool_saas_staff/data/models/classSection.dart';
-import 'package:eschool_saas_staff/data/models/sessionYear.dart';
-import 'package:eschool_saas_staff/data/repositories/academicRepository.dart';
+import 'package:nms_teacher/data/models/classSection.dart';
+import 'package:nms_teacher/data/models/sessionYear.dart';
+import 'package:nms_teacher/data/repositories/academicRepository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class ClassesAndSessionYearsState {}

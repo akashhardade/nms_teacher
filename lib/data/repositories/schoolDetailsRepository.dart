@@ -1,7 +1,7 @@
 
 
-import 'package:eschool_saas_staff/data/models/schoolDetails.dart';
-import 'package:eschool_saas_staff/utils/api.dart';
+import 'package:nms_teacher/data/models/schoolDetails.dart';
+import 'package:nms_teacher/utils/api.dart';
 
 class Schooldetailsfetch {
   static Future<SchoolDetails> fetchSchoolDetails() async {

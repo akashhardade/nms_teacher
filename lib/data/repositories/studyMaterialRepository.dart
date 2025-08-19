@@ -1,6 +1,6 @@
 import 'package:dio/dio.dart';
-import 'package:eschool_saas_staff/data/models/studyMaterial.dart';
-import 'package:eschool_saas_staff/utils/api.dart';
+import 'package:nms_teacher/data/models/studyMaterial.dart';
+import 'package:nms_teacher/utils/api.dart';
 
 class StudyMaterialRepository {
   Future<void> deleteStudyMaterial({required int fileId}) async {

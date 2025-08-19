@@ -1,4 +1,4 @@
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
 
 enum StudyMaterialType {
   file,

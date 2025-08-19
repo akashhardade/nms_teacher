@@ -1,5 +1,5 @@
-import 'package:eschool_saas_staff/data/models/staffPayRoll.dart';
-import 'package:eschool_saas_staff/data/repositories/payRollRepository.dart';
+import 'package:nms_teacher/data/models/staffPayRoll.dart';
+import 'package:nms_teacher/data/repositories/payRollRepository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class StaffsPayrollState {}

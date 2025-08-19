@@ -1,5 +1,5 @@
-import 'package:eschool_saas_staff/data/models/offlineExam.dart';
-import 'package:eschool_saas_staff/data/repositories/examRepository.dart';
+import 'package:nms_teacher/data/models/offlineExam.dart';
+import 'package:nms_teacher/data/repositories/examRepository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class OfflineExamsState {}

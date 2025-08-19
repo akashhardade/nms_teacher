@@ -1,5 +1,5 @@
-import 'package:eschool_saas_staff/data/models/studentDetails.dart';
-import 'package:eschool_saas_staff/data/repositories/studentRepository.dart';
+import 'package:nms_teacher/data/models/studentDetails.dart';
+import 'package:nms_teacher/data/repositories/studentRepository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class StudentsState {}

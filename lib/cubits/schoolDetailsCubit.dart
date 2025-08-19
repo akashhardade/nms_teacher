@@ -1,6 +1,6 @@
 
-import 'package:eschool_saas_staff/data/models/schoolDetails.dart';
-import 'package:eschool_saas_staff/data/repositories/schoolDetailsRepository.dart';
+import 'package:nms_teacher/data/models/schoolDetails.dart';
+import 'package:nms_teacher/data/repositories/schoolDetailsRepository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class SchooldetailsState  {}

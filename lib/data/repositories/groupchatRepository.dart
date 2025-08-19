@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:eschool_saas_staff/utils/api.dart';
+import 'package:nms_teacher/utils/api.dart';
 import 'package:flutter/foundation.dart';
 import 'package:image_picker/image_picker.dart';
 

@@ -1,5 +1,5 @@
-import 'package:eschool_saas_staff/data/repositories/attendanceRepository.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
+import 'package:nms_teacher/data/repositories/attendanceRepository.dart';
+import 'package:nms_teacher/utils/constants.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class SubmitAttendanceState {}

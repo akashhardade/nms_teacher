@@ -1,15 +1,15 @@
 import 'dart:math';
 
-import 'package:eschool_saas_staff/cubits/exam/downloadStudentResultCubit.dart';
-import 'package:eschool_saas_staff/data/models/studentResult.dart';
-import 'package:eschool_saas_staff/ui/screens/offlineResult/widgets/downloadStudentResultDialog.dart';
-import 'package:eschool_saas_staff/ui/screens/offlineResult/widgets/studentResultSubjectMarksBottomsheet.dart';
-import 'package:eschool_saas_staff/ui/styles/themeExtensions/customColorsExtension.dart';
-import 'package:eschool_saas_staff/ui/widgets/customTextButton.dart';
-import 'package:eschool_saas_staff/ui/widgets/customTextContainer.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
-import 'package:eschool_saas_staff/utils/utils.dart';
+import 'package:nms_teacher/cubits/exam/downloadStudentResultCubit.dart';
+import 'package:nms_teacher/data/models/studentResult.dart';
+import 'package:nms_teacher/ui/screens/offlineResult/widgets/downloadStudentResultDialog.dart';
+import 'package:nms_teacher/ui/screens/offlineResult/widgets/studentResultSubjectMarksBottomsheet.dart';
+import 'package:nms_teacher/ui/styles/themeExtensions/customColorsExtension.dart';
+import 'package:nms_teacher/ui/widgets/customTextButton.dart';
+import 'package:nms_teacher/ui/widgets/customTextContainer.dart';
+import 'package:nms_teacher/utils/constants.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
+import 'package:nms_teacher/utils/utils.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:get/get.dart';

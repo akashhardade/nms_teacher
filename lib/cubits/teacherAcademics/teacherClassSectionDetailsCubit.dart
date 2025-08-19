@@ -1,5 +1,5 @@
-import 'package:eschool_saas_staff/data/models/classSection.dart';
-import 'package:eschool_saas_staff/data/repositories/teacherAcademicRepository.dart';
+import 'package:nms_teacher/data/models/classSection.dart';
+import 'package:nms_teacher/data/repositories/teacherAcademicRepository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class TeacherClassSectionDetailsState {}

@@ -1,4 +1,4 @@
-import 'package:eschool_saas_staff/data/models/payRollSetting.dart';
+import 'package:nms_teacher/data/models/payRollSetting.dart';
 
 class StaffSalary {
   final int? id;

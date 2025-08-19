@@ -1,7 +1,7 @@
-import 'package:eschool_saas_staff/data/models/staffSalary.dart';
-import 'package:eschool_saas_staff/ui/widgets/allowancesAndDeductionsContainer.dart';
-import 'package:eschool_saas_staff/ui/widgets/customBottomsheet.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
+import 'package:nms_teacher/data/models/staffSalary.dart';
+import 'package:nms_teacher/ui/widgets/allowancesAndDeductionsContainer.dart';
+import 'package:nms_teacher/ui/widgets/customBottomsheet.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
 import 'package:flutter/material.dart';
 
 class AllowanceAndDeductionsBottomsheet extends StatelessWidget {

@@ -1,4 +1,4 @@
-import 'package:eschool_saas_staff/ui/widgets/customTextContainer.dart';
+import 'package:nms_teacher/ui/widgets/customTextContainer.dart';
 import 'package:flutter/material.dart';
 
 class CustomTextButton extends StatelessWidget {

@@ -1,6 +1,6 @@
-import 'package:eschool_saas_staff/data/models/assignmentSubmission.dart';
-import 'package:eschool_saas_staff/data/models/studyMaterial.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
+import 'package:nms_teacher/data/models/assignmentSubmission.dart';
+import 'package:nms_teacher/data/models/studyMaterial.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
 import 'package:flutter/material.dart';
 
 ///[Do not add / at the end of the url]

@@ -1,6 +1,6 @@
-import 'package:eschool_saas_staff/data/models/leaveRequest.dart';
-import 'package:eschool_saas_staff/data/repositories/leaveRepository.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
+import 'package:nms_teacher/data/models/leaveRequest.dart';
+import 'package:nms_teacher/data/repositories/leaveRepository.dart';
+import 'package:nms_teacher/utils/constants.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class UserLeavesState {}

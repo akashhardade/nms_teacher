@@ -1,12 +1,12 @@
-import 'package:eschool_saas_staff/app/routes.dart';
-import 'package:eschool_saas_staff/cubits/homeScreenDataCubit.dart';
-import 'package:eschool_saas_staff/data/models/holiday.dart';
-import 'package:eschool_saas_staff/ui/screens/holidaysScreen.dart';
-import 'package:eschool_saas_staff/ui/screens/home/widgets/homeContainer/widgets/contentTitleWithViewmoreButton.dart';
+import 'package:nms_teacher/app/routes.dart';
+import 'package:nms_teacher/cubits/homeScreenDataCubit.dart';
+import 'package:nms_teacher/data/models/holiday.dart';
+import 'package:nms_teacher/ui/screens/holidaysScreen.dart';
+import 'package:nms_teacher/ui/screens/home/widgets/homeContainer/widgets/contentTitleWithViewmoreButton.dart';
 
-import 'package:eschool_saas_staff/ui/widgets/holidayContainer.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
-import 'package:eschool_saas_staff/utils/labelKeys.dart';
+import 'package:nms_teacher/ui/widgets/holidayContainer.dart';
+import 'package:nms_teacher/utils/constants.dart';
+import 'package:nms_teacher/utils/labelKeys.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:get/route_manager.dart';

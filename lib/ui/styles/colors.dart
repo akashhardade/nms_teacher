@@ -1,4 +1,4 @@
-import 'package:eschool_saas_staff/ui/styles/themeExtensions/customColorsExtension.dart';
+import 'package:nms_teacher/ui/styles/themeExtensions/customColorsExtension.dart';
 import 'package:flutter/material.dart';
 
 //Replace these colors accoridng to ui

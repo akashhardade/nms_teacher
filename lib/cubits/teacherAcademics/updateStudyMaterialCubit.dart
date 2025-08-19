@@ -1,6 +1,6 @@
-import 'package:eschool_saas_staff/data/models/pickedStudyMaterial.dart';
-import 'package:eschool_saas_staff/data/models/studyMaterial.dart';
-import 'package:eschool_saas_staff/data/repositories/studyMaterialRepository.dart';
+import 'package:nms_teacher/data/models/pickedStudyMaterial.dart';
+import 'package:nms_teacher/data/models/studyMaterial.dart';
+import 'package:nms_teacher/data/repositories/studyMaterialRepository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class UpdateStudyMaterialState {}

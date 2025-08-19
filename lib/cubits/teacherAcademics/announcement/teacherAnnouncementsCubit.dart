@@ -1,5 +1,5 @@
-import 'package:eschool_saas_staff/data/models/teacherAnnouncement.dart';
-import 'package:eschool_saas_staff/data/repositories/teacherAnnouncementRepository.dart';
+import 'package:nms_teacher/data/models/teacherAnnouncement.dart';
+import 'package:nms_teacher/data/repositories/teacherAnnouncementRepository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class TeacherAnnouncementsState {}

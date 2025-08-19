@@ -1,7 +1,7 @@
-import 'package:eschool_saas_staff/data/models/additionalUserDetails.dart';
-import 'package:eschool_saas_staff/data/models/role.dart';
-import 'package:eschool_saas_staff/data/models/school.dart';
-import 'package:eschool_saas_staff/utils/constants.dart';
+import 'package:nms_teacher/data/models/additionalUserDetails.dart';
+import 'package:nms_teacher/data/models/role.dart';
+import 'package:nms_teacher/data/models/school.dart';
+import 'package:nms_teacher/utils/constants.dart';
 
 class UserDetails {
   final int? id;

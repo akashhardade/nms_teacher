@@ -1,4 +1,4 @@
-import 'package:eschool_saas_staff/data/models/studentDetails.dart';
+import 'package:nms_teacher/data/models/studentDetails.dart';
 
 class StudentResult {
   final int? id;

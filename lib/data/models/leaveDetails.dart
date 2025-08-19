@@ -1,4 +1,4 @@
-import 'package:eschool_saas_staff/data/models/role.dart';
+import 'package:nms_teacher/data/models/role.dart';
 
 class LeaveDetails {
   final int? id;

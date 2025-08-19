@@ -1,7 +1,7 @@
-import 'package:eschool_saas_staff/data/models/fee.dart';
-import 'package:eschool_saas_staff/data/models/sessionYear.dart';
-import 'package:eschool_saas_staff/data/repositories/academicRepository.dart';
-import 'package:eschool_saas_staff/data/repositories/feeRepository.dart';
+import 'package:nms_teacher/data/models/fee.dart';
+import 'package:nms_teacher/data/models/sessionYear.dart';
+import 'package:nms_teacher/data/repositories/academicRepository.dart';
+import 'package:nms_teacher/data/repositories/feeRepository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class SessionYearAndFeesState {}

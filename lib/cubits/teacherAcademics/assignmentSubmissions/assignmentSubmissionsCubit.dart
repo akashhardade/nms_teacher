@@ -1,7 +1,7 @@
 // ignore: depend_on_referenced_packages
 import 'package:bloc/bloc.dart';
-import 'package:eschool_saas_staff/data/models/assignmentSubmission.dart';
-import 'package:eschool_saas_staff/data/repositories/assignmentSubmissionsRepository.dart';
+import 'package:nms_teacher/data/models/assignmentSubmission.dart';
+import 'package:nms_teacher/data/repositories/assignmentSubmissionsRepository.dart';
 import 'package:flutter/foundation.dart';
 
 @immutable
