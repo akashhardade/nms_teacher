@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "336027615221",
+    "project_id": "myedulight-pro",
+    "storage_bucket": "myedulight-pro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:336027615221:android:af2faebd2cb9748c6faabc",
+        "android_client_info": {
+          "package_name": "com.myedulightproteacher.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5_GhLnnS1LLSHYP4H8VEyzXup_afUy44"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
