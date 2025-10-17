@@ -4,7 +4,8 @@ import 'package:nms_teacher/utils/labelKeys.dart';
 import 'package:flutter/material.dart';
 
 ///[Do not add / at the end of the url]
-const String baseUrl = "https://myedulightpro.com";
+const String baseUrl = "https://myedulightpro.com"; //prod URL
+// const String baseUrl = "https://uat.myedulight.com"; // UAT URL
 
 const String databaseUrl = "$baseUrl/api/";
 
@@ -43,7 +44,7 @@ List<String> months = [
   septemberKey,
   octoberKey,
   novemberKey,
-  decemberKey
+  decemberKey,
 ];
 
 enum LeaveDayType { today, tomorrow, upcoming }
@@ -78,7 +79,7 @@ const List<String> weekDays = [
   "Thursday",
   "Friday",
   "Saturday",
-  "Sunday"
+  "Sunday",
 ];
 
 String getLeaveTypeValueFromKey({required String leaveTypeKey}) {
@@ -132,7 +133,8 @@ StudentAttendanceStatus getStudentAttendanceStatusFromValue(int status) {
 }
 
 String getStudentAttendanceStatusKey(
-    StudentAttendanceStatus studentAttendanceStatus) {
+  StudentAttendanceStatus studentAttendanceStatus,
+) {
   if (studentAttendanceStatus == StudentAttendanceStatus.absent) {
     return absentKey;
   }
@@ -175,22 +177,10 @@ final List<AssignmentSubmissionStatus> allAssignmentSubmissionStatus = [
 
 //For Study Material type dropdown items
 List<StudyMaterialTypeItem> allStudyMaterialTypeItems = [
-  StudyMaterialTypeItem(
-    type: 1,
-    title: fileUploadKey,
-  ),
-  StudyMaterialTypeItem(
-    type: 2,
-    title: youtubeLinkKey,
-  ),
-  StudyMaterialTypeItem(
-    type: 3,
-    title: videoUploadKey,
-  ),
-  StudyMaterialTypeItem(
-    type: 4,
-    title: otherLinkKey,
-  ),
+  StudyMaterialTypeItem(type: 1, title: fileUploadKey),
+  StudyMaterialTypeItem(type: 2, title: youtubeLinkKey),
+  StudyMaterialTypeItem(type: 3, title: videoUploadKey),
+  StudyMaterialTypeItem(type: 4, title: otherLinkKey),
 ];
 
 const String teacherRoleKey = "Teacher";

@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "336027615221",
-    "project_id": "myedulight-pro",
-    "storage_bucket": "myedulight-pro.firebasestorage.app"
+    "project_number": "766763634142",
+    "project_id": "nms-school-teacher",
+    "storage_bucket": "nms-school-teacher.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:336027615221:android:af2faebd2cb9748c6faabc",
+        "mobilesdk_app_id": "1:766763634142:android:32a6c212e912d944aa214f",
         "android_client_info": {
           "package_name": "com.nmsteacher.app"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyC5_GhLnnS1LLSHYP4H8VEyzXup_afUy44"
+          "current_key": "AIzaSyCc_bLPrDjkP5tHUtAv_epcSU4vGPuOCzk"
         }
       ],
       "services": {

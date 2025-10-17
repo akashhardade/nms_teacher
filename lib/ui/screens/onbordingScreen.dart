@@ -42,97 +42,101 @@ class _OnbordingScreenState extends State<OnbordingScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(body: BlocBuilder<SchooldetailsCubit, SchooldetailsState>(
-      builder: (context, state) {
-        if (state is SchooldetailsFetchSuccess) {
-          return SingleChildScrollView(
-            child: Padding(
-              padding: EdgeInsets.only(
-                  top: context.height * (0.06), left: 15, right: 15),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.center,
-                children: [
-                  CachedNetworkImage(
-                    imageUrl: '${state.schoolDetails.schoolLogo}',
-                    errorWidget: (context, url, error) => SvgPicture.asset(
+    return Scaffold(
+      body: BlocBuilder<SchooldetailsCubit, SchooldetailsState>(
+        builder: (context, state) {
+          if (state is SchooldetailsFetchSuccess) {
+            return SingleChildScrollView(
+              child: Padding(
+                padding: EdgeInsets.only(
+                  top: context.height * (0.06),
+                  left: 15,
+                  right: 15,
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  children: [
+                    CachedNetworkImage(
+                      imageUrl: '${state.schoolDetails.schoolLogo}',
+                      errorWidget: (context, url, error) => Image.asset(
+                        "assets/images/splash_logo.png",
+                        fit: BoxFit.fill,
+                      ),
+                      height: context.height * 0.17,
+                      width: context.width * 0.4,
                       fit: BoxFit.fill,
-                      Utils.getImagePath("appLogo.svg"),
                     ),
-                    height: context.height * 0.17,
-                    width: context.width * 0.4,
-                    fit: BoxFit.fill,
-                  ),
-                  SizedBox(height: context.height * 0.03),
-                  Text(
-                    '${state.schoolDetails.schoolName}',
-                    style: TextStyle(
-                      fontSize: 25,
-                      fontWeight: FontWeight.bold,
-                      color: Color(0xff22577a),
+                    SizedBox(height: context.height * 0.03),
+                    Text(
+                      '${state.schoolDetails.schoolName}',
+                      style: TextStyle(
+                        fontSize: 25,
+                        fontWeight: FontWeight.bold,
+                        color: Color(0xff22577a),
+                      ),
                     ),
-                  ),
-                  GridView.builder(
-                    padding: EdgeInsets.only(top: context.height * 0.03),
-                    gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-                      crossAxisCount: 2,
-                      mainAxisSpacing: 10,
-                      crossAxisSpacing: 8,
-                      mainAxisExtent: context.height * 0.22,
-                    ),
-                    shrinkWrap: true,
-                    physics: NeverScrollableScrollPhysics(),
-                    itemCount: 4,
-                    itemBuilder: (context, index) {
-                      String? imageUrl = (state.schoolDetails.schoolImages !=
-                                  null &&
-                              state.schoolDetails.schoolImages!.length > index)
-                          ? state.schoolDetails.schoolImages![index]
-                          : '';
+                    GridView.builder(
+                      padding: EdgeInsets.only(top: context.height * 0.03),
+                      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                        crossAxisCount: 2,
+                        mainAxisSpacing: 10,
+                        crossAxisSpacing: 8,
+                        mainAxisExtent: context.height * 0.22,
+                      ),
+                      shrinkWrap: true,
+                      physics: NeverScrollableScrollPhysics(),
+                      itemCount: 4,
+                      itemBuilder: (context, index) {
+                        String? imageUrl =
+                            (state.schoolDetails.schoolImages != null &&
+                                state.schoolDetails.schoolImages!.length >
+                                    index)
+                            ? state.schoolDetails.schoolImages![index]
+                            : '';
 
-                      return ClipRRect(
-                        borderRadius: BorderRadius.circular(10),
-                        child: imageUrl.isNotEmpty
-                            ? CachedNetworkImage(
-                                imageUrl: imageUrl,
-                                placeholder: (context, url) => Center(
-                                  child: CircularProgressIndicator(),
-                                ),
-                                errorWidget: (context, url, error) =>
-                                    SvgPicture.asset(
-                                  Utils.getImagePath("appLogo.svg"),
+                        return ClipRRect(
+                          borderRadius: BorderRadius.circular(10),
+                          child: imageUrl.isNotEmpty
+                              ? CachedNetworkImage(
+                                  imageUrl: imageUrl,
+                                  placeholder: (context, url) => Center(
+                                    child: CircularProgressIndicator(),
+                                  ),
+                                  errorWidget: (context, url, error) =>
+                                      Image.asset(
+                                        "assets/images/splash_logo.png",
+                                        fit: BoxFit.fill,
+                                      ),
+                                  fit: BoxFit.fill,
+                                )
+                              : Image.asset(
+                                  "assets/images/splash_logo.png",
                                   fit: BoxFit.fill,
                                 ),
-                                fit: BoxFit.fill,
-                              )
-                            : SvgPicture.asset(
-                                Utils.getImagePath("appLogo.svg"),
-                                fit: BoxFit.fill,
-                              ),
-                      );
-                    },
-                  ),
-                  SizedBox(height: context.height * 0.03),
-                  Text(
-                    '${state.schoolDetails.schoolTagline}',
-                    style: TextStyle(
-                      fontSize: 25,
-                      fontWeight: FontWeight.bold,
-                      color: Color(0xff22577a),
+                        );
+                      },
                     ),
-                    textAlign: TextAlign.center,
-                  ),
-                ],
+                    SizedBox(height: context.height * 0.03),
+                    Text(
+                      '${state.schoolDetails.schoolTagline}',
+                      style: TextStyle(
+                        fontSize: 25,
+                        fontWeight: FontWeight.bold,
+                        color: Color(0xff22577a),
+                      ),
+                      textAlign: TextAlign.center,
+                    ),
+                  ],
+                ),
               ),
-            ),
-          );
-        }
-        if (state is SchooldetailsFetchInProgress) {
-          return const Center(
-            child: CircularProgressIndicator(),
-          );
-        }
-        return Container();
-      },
-    ));
+            );
+          }
+          if (state is SchooldetailsFetchInProgress) {
+            return const Center(child: CircularProgressIndicator());
+          }
+          return Container();
+        },
+      ),
+    );
   }
 }

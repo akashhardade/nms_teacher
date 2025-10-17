@@ -1,6 +1,11 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          xmlns:tools="http://schemas.android.com/tools">
 
     <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Remove READ_MEDIA permissions added by merged libraries (Android 13+ permissions) -->
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" tools:node="remove" />
 
     <queries>
     <!-- If your app checks for SMS support -->
@@ -20,7 +25,7 @@
     </queries>
 
     <application
-        android:label="MyEduLight Pro Teacher"
+        android:label="NMS Teacher"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
